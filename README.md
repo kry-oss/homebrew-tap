@@ -20,8 +20,13 @@ No GitHub token is needed.
 ## How this tap is updated
 
 Do not edit the files here by hand. Each tool's release workflow writes its own entry: CLIs
-go in `Formula/`, macOS apps in `Casks/`. A tool's repository needs a
-`HOMEBREW_TAP_GITHUB_TOKEN` secret with write access to this repository only.
+go in `Formula/`, macOS apps in `Casks/`.
+
+Workflows write here with a short-lived token from the kry-oss tap GitHub App, which is
+installed only on this repository with Contents: write. To let a tool publish, give its
+repository access to the org variable `HOMEBREW_TAP_APP_ID` and the org secret
+`HOMEBREW_TAP_APP_PRIVATE_KEY`, and mint the token in its release workflow with
+`actions/create-github-app-token` (see `release.yml` in `kry-oss/accessboss-cli`).
 
 ## License
 
