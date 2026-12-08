@@ -11,8 +11,6 @@ step, and `brew upgrade` keeps it up to date afterwards:
 brew install kry-oss/tap/<formula>
 ```
 
-No GitHub token is needed.
-
 | Formula | Repository |
 |---|---|
 | `accessboss` | [kry-oss/accessboss-cli](https://github.com/kry-oss/accessboss-cli) |
