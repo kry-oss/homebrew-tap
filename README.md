@@ -14,6 +14,8 @@ brew install kry-oss/tap/<formula>
 | Formula | Repository |
 |---|---|
 | `accessboss` | [kry-oss/accessboss-cli](https://github.com/kry-oss/accessboss-cli) |
+| `awssso` | [kry-oss/awssso](https://github.com/kry-oss/awssso) |
+| `dave` | [kry-oss/dave-cli2](https://github.com/kry-oss/dave-cli2) |
 
 ## How this tap is updated
 
