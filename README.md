@@ -4,18 +4,20 @@ Homebrew formulae and casks for Kry's open-source command-line tools.
 
 ## Install
 
-Use the fully qualified name. Homebrew taps the repository and trusts that formula in one
+Use the fully qualified name. Homebrew taps the repository and trusts that formula or cask in one
 step, and `brew upgrade` keeps it up to date afterwards:
 
 ```bash
 brew install kry-oss/tap/<formula>
+brew install --cask kry-oss/tap/<cask>
 ```
 
-| Formula | Repository |
-|---|---|
-| `accessboss` | [kry-oss/accessboss-cli](https://github.com/kry-oss/accessboss-cli) |
-| `awssso` | [kry-oss/awssso](https://github.com/kry-oss/awssso) |
-| `dave` | [kry-oss/dave-cli2](https://github.com/kry-oss/dave-cli2) |
+| Name | Kind | Repository |
+|---|---|---|
+| `accessboss` | formula | [kry-oss/accessboss-cli](https://github.com/kry-oss/accessboss-cli) |
+| `awssso` | formula | [kry-oss/awssso](https://github.com/kry-oss/awssso) |
+| `dave` | formula | [kry-oss/dave-cli2](https://github.com/kry-oss/dave-cli2) |
+| `colimabar` | cask | [kry-oss/colimabar](https://github.com/kry-oss/colimabar) |
 
 ## How this tap is updated
 
